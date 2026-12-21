@@ -19,7 +19,6 @@ on:
         type: choice
         options:
           - openwrt:25.12.7
-          - openwrt:25.12.6
           - openwrt:24.10.8
           - immortalwrt:25.12.2
           - immortalwrt:24.10.6
